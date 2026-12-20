@@ -96,7 +96,6 @@ GlowGuide also provides ingredient label scanning, product suggestions, budget-a
 
 ## **System Architecture**
 
-\`\`\`text\
 GlowGuide/\
 │\
 ├── app.py\
@@ -133,7 +132,6 @@ GlowGuide/\
 ├── requirements.txt\
 ├── pytest.ini\
 └── README.md\
-\`\`\`
 
 ## **Installation & Setup**
 

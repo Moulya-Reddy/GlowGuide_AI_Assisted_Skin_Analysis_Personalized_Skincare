@@ -96,42 +96,36 @@ GlowGuide also provides ingredient label scanning, product suggestions, budget-a
 
 ## **System Architecture**
 
-GlowGuide/\
-│\
-├── app.py\
-│\
-├── core/\
-│   ├── skin_analysis.py\
-│   ├── skin_profile.py\
-│   ├── ingredient_engine.py\
-│   ├── compatibility.py\
-│   ├── routine_generator.py\
-│   ├── product_engine.py\
-│   ├── application_guide.py\
-│   ├── climate.py\
-│   ├── knowledge.py\
-│   └── db.py\
-│\
-├── data/\
-│   ├── ingredients.json\
-│   └── products.json\
-│\
-├── models/\
-│   └── acne_classifier/\
-│\
-├── static/\
-│   ├── app.js\
-│   └── style.css\
-│\
-├── templates/\
-│   └── index.html\
-│\
-├── tests/\
-│   └── test_core.py\
-│\
-├── requirements.txt\
-├── pytest.ini\
-└── README.md\
+## 📁 Project Structure
+
+GlowGuide/
+├── app.py                      # Flask application and API endpoints
+├── core/
+│   ├── skin_analysis.py        # Facial analysis, scores, overlays and heatmaps
+│   ├── skin_profile.py         # Skin profile construction
+│   ├── ingredient_engine.py    # Ingredient recommendations and label scanning
+│   ├── compatibility.py        # Ingredient compatibility checks
+│   ├── routine_generator.py    # AM/PM skincare routine generation
+│   ├── product_engine.py       # Product selection, pricing and alternatives
+│   ├── application_guide.py    # Application and layering guidance
+│   ├── climate.py              # Climate context
+│   ├── knowledge.py            # Ingredient knowledge base
+│   └── db.py                   # SQLite history and progress storage
+├── data/
+│   ├── ingredients.json        # Ingredient dataset
+│   └── products.json           # Product catalog
+├── models/
+│   └── acne_classifier/        # Optional trained model checkpoint
+├── static/
+│   ├── app.js                  # Frontend JavaScript
+│   └── style.css               # UI styling
+├── templates/
+│   └── index.html              # Main web interface
+├── tests/
+│   └── test_core.py             # Core logic and API tests
+├── requirements.txt             # Python dependencies
+├── pytest.ini                   # Pytest configuration
+└── README.md                    # Project documentation
 
 ## **Installation & Setup**
 

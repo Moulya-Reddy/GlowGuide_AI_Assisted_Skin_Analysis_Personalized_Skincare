@@ -139,53 +139,53 @@ GlowGuide/
 
 ### **1. Clone the Repository**
 
-\`\`\`bash\
+```bash\
 git clone https\://github.com/Moulya-Reddy/GlowGuide.git\
 cd GlowGuide\
-\`\`\`
+```
 
 ### **2. Create a Virtual Environment**
 
 **macOS / Linux**
 
-\`\`\`bash\
+```bash\
 python3.11 -m venv .venv\
 source .venv/bin/activate\
-\`\`\`
+```
 
 **Windows PowerShell**
 
-\`\`\`powershell\
+```powershell\
 py -3.11 -m venv .venv\
 .venv\Scripts\Activate.ps1\
-\`\`\`
+```
 
 ### **3. Install Dependencies**
 
-\`\`\`bash\
+```bash\
 python -m pip install --upgrade pip\
 pip install -r requirements.txt\
-\`\`\`
+```
 
 ### **4. Run the Application**
 
-\`\`\`bash\
+```bash\
 python app.py\
-\`\`\`
+```
 
 Open the application in your browser:
 
-\`\`\`text\
+```text\
 http\://127.0.0.1:5000\
-\`\`\`
+```
 
 ## **Running Tests**
 
 Run the test suite from the project root:
 
-\`\`\`bash\
+```bash\
 python -m pytest\
-\`\`\`
+```
 
 The test suite covers:
 
@@ -220,14 +220,14 @@ Accepts questionnaire information and an optional consented facial image.
 
 Example request:
 
-\`\`\`bash\
+```bash\
 curl -X POST http\://127.0.0.1:5000/api/analyze \\\
 &#x20; -F "country=IN" \\\
 &#x20; -F "budget=budget" \\\
 &#x20; -F "skin_type=dry" \\\
 &#x20; -F "concerns=acne" \\\
 &#x20; -F "concerns=pigmentation"\
-\`\`\`
+```
 
 The response includes:
 
@@ -247,11 +247,11 @@ The response includes:
 
 Example JSON request:
 
-\`\`\`json\
+```json\
 {\
 &#x20; "text": "Aqua, Glycerin, Niacinamide"\
 }\
-\`\`\`
+```
 
 Returns recognized ingredient information and label scan results.
 

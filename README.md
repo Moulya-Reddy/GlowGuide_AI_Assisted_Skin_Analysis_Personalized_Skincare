@@ -1,215 +1,305 @@
-GlowGuide — AI-Assisted Skin Analysis & Personalized Skincare
-<p align="center">
-  <strong>A privacy-conscious skincare companion that combines classical computer vision, ingredient intelligence, and personalized routine generation.</strong>
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Python-3.11-blue?logo=python" alt="Python">
-  <img src="https://img.shields.io/badge/Flask-Web%20App-black?logo=flask" alt="Flask">
-  <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv" alt="OpenCV">
-  <img src="https://img.shields.io/badge/MediaPipe-Face%20Landmarks-blue" alt="MediaPipe">
-  <img src="https://img.shields.io/badge/Tests-Pytest-brightgreen?logo=pytest" alt="Pytest">
-  <img src="https://img.shields.io/badge/Status-Research%20%2F%20Prototype-orange" alt="Project status">
-</p>Overview
-GlowGuide is a local, CPU-friendly skincare analysis and recommendation web application. It combines facial-region analysis using computer vision with a skincare knowledge and product engine to help users explore cosmetic skin observations and build a personalized AM/PM routine.
+# **GlowGuide — AI-Assisted Skin Analysis & Personalized Skincare**
 
-Users can optionally submit a facial photo for image-based observations, or complete a questionnaire to receive a routine without photo analysis. The application can also scan ingredient labels, flag ingredient compatibility concerns, provide application guidance, and estimate routine cost based on its product data.
-Important: GlowGuide is a cosmetic information prototype, not a medical device. Its image-derived scores are heuristic measurements and are not clinically validated. It cannot diagnose skin conditions or determine the medical cause of a skin concern.
+## **Overview**
 
-Key Features
-1. Facial Photo Analysis
+**GlowGuide** is a computer vision-based skincare analysis and personalized recommendation web application built using Python, Flask, OpenCV, and MediaPipe.
+
+The application combines facial-region analysis, ingredient intelligence, compatibility checking, and product recommendation logic to help users explore cosmetic skin observations and create personalized AM/PM skincare routines.
+
+Users can upload a facial image for visual analysis or complete a questionnaire to receive skincare recommendations without uploading a photo.
+
+GlowGuide also provides ingredient label scanning, product suggestions, budget-aware routine generation, application guidance, and optional acne classification using a trained deep learning model.
+
+> **Disclaimer:** GlowGuide is a skincare information prototype, not a medical device. Its image-derived scores are heuristic and not clinically validated. It cannot diagnose skin conditions or replace professional medical advice.
+
+## **Key Features**
+
+### **1. AI-Assisted Facial Skin Analysis**
+
 - Accepts JPG, JPEG, PNG, and WebP images.
-- Uses MediaPipe FaceMesh landmarks to define facial regions when available.
-- Includes an OpenCV Haar-cascade fallback with approximate facial zones.
-- Analyzes regions such as forehead, nose, cheeks, chin, and under-eye areas.
-- Computes heuristic observations for redness, blemishes, pigmentation, texture, shine, fine lines, and dark circles.
-- Returns photo-quality notes, region scores, confidence estimate, annotated overlay, and a heatmap visualization.
-- Performs image analysis locally in the application process; uploaded photos are not stored by the application.
-2. Personalized Skincare Routine
-- Builds a cosmetic skin profile from questionnaire answers and optional image analysis.
-- Generates morning (AM) and evening (PM) routine steps.
-- Recommends ingredient categories based on reported concerns and profile information.
-- Provides usage/application guidance, rationale, and treatment scheduling.
-- Includes a weekly schedule for selected active ingredients.
-- Adjusts recommendations for sensitivity, beginner experience, pregnancy-related ingredient exclusions, and other questionnaire conditions supported by the project logic.
-3. Ingredient Label Scanner
-- Accepts a text list of cosmetic ingredients.
-- Identifies recognized ingredients from the local ingredient knowledge base.
-- Helps users review ingredients and potential compatibility concerns.
-4. Ingredient Compatibility Checks
-- Flags selected ingredient combinations as avoid, caution, or other supported compatibility levels.
-- Checks combinations in the generated plan and against ingredients detected in current product labels.
-- Provides warnings intended to encourage cautious cosmetic use.
-5. Product Suggestions & Budget Support
-- Looks up products from the bundled product dataset.
-- Supports country/currency-aware product selection logic.
-- Presents selected products and alternatives where available.
-- Estimates routine cost using the application's assumption that each product lasts approximately two months.
-- Can attempt lower-cost substitutions when a supplied monthly budget is exceeded.
-- Product prices are dataset-based estimates and are not guaranteed to be current retail prices.
-6. Application Guidance & Climate Context
-- Includes ingredient/product application instructions and layering guidance.
-- Can incorporate city-based climate context into routine output when available.
-7. Optional Acne Classification Checkpoint
-- Supports an optional trained MobileNetV3-Small acne severity checkpoint.
-- The model is not bundled with the source project.
-- If a compatible .pt or .pth checkpoint is placed in the expected directory and PyTorch dependencies are installed, the application can attempt inference.
-- This optional output is a research baseline and is not a clinical assessment.
-8. Privacy & Request Safeguards
-- Photo analysis requires explicit consent in the request.
-- Uploaded photos are processed in memory and are not persisted by the app.
-- Saved history stores scores and related routine/progress fields, not the original photo.
-- API endpoints include basic per-IP request throttling.
-- Image uploads are size-limited and validated for allowed extensions and readable image content.
-Tech Stack
-Component	Technology
-Backend	Python, Flask
-Computer vision	OpenCV
-Facial landmarks	MediaPipe FaceMesh
-Image handling	Pillow, NumPy
-Frontend	HTML, CSS, JavaScript
-Data	Local JSON ingredient and product datasets
-Persistence	SQLite
-Testing	Pytest
-Optional model inference	PyTorch, Torchvision
-Architecture
-GlowGuide/
-├── app.py                       # Flask application and HTTP API
-├── core/
-│   ├── skin_analysis.py         # Facial zones, image measurements, overlays, heatmaps
-│   ├── skin_profile.py          # Skin profile construction
-│   ├── ingredient_engine.py     # Ingredient selection and label scanning
-│   ├── compatibility.py         # Ingredient combination checks
-│   ├── routine_generator.py     # AM/PM plan and weekly schedule generation
-│   ├── product_engine.py        # Product lookup, alternatives, prices and currency
-│   ├── application_guide.py     # Application instructions and layering
-│   ├── climate.py               # City/climate context
-│   ├── knowledge.py             # Ingredient knowledge and active categories
-│   ├── db.py                    # SQLite history persistence
-│   └── __init__.py
-├── data/
-│   ├── ingredients.json          # Ingredient data
-│   └── products.json             # Product catalog data
-├── models/
-│   └── acne_classifier/          # Optional compatible .pt/.pth checkpoint
-├── static/
-│   ├── app.js                    # Frontend behavior
-│   └── style.css                 # Application styling
-├── templates/
-│   └── index.html                # Main web interface
-├── tests/
-│   └── test_core.py              # Core logic and API tests
-├── requirements.txt
-├── pytest.ini
-└── README.md
-Getting Started
-Prerequisites
-- Python 3.11 recommended (the existing project environment uses Python 3.11).
-- pip
-- A modern web browser
-MediaPipe is pinned to version 0.10.14 because the project uses its FaceMesh API.
-1. Clone the repository
-git clone https://github.com/Moulya-Reddy/GlowGuide.git
-cd GlowGuide
-If your repository uses a different name, replace GlowGuide with the correct repository name.
-2. Create and activate a virtual environment
-macOS / Linux
-python3.11 -m venv .venv
-source .venv/bin/activate
-Windows PowerShell
-py -3.11 -m venv .venv
-.venv\Scripts\Activate.ps1
-3. Install dependencies
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-4. Run the application
-python app.py
-Open the local application in your browser:
-http://127.0.0.1:5000
-Stop the development server with Ctrl+C.
-Running Tests
+- Uses MediaPipe FaceMesh to detect facial landmarks and define facial regions.
+- Includes an OpenCV Haar-cascade fallback for approximate facial region detection.
+- Analyzes forehead, cheeks, nose, chin, and under-eye regions.
+- Generates heuristic observations for redness, blemishes, pigmentation, texture, shine, fine lines, and dark circles.
+- Provides regional scores, confidence estimates, photo-quality notes, annotated overlays, and heatmap visualizations.
+- Processes uploaded images locally without storing the original photos.
+
+### **2. Personalized Skincare Routine Generation**
+
+- Builds personalized skin profiles using questionnaire responses and optional image analysis.
+- Generates morning (AM) and evening (PM) skincare routines.
+- Recommends ingredient categories based on reported skin concerns and profile information.
+- Provides application instructions, ingredient rationale, and usage schedules.
+- Generates weekly schedules for selected active ingredients.
+- Incorporates sensitivity, beginner experience, and supported ingredient-exclusion conditions into recommendations.
+
+### **3. Ingredient Label Scanner**
+
+- Accepts cosmetic ingredient lists as text input.
+- Identifies recognized ingredients using a local ingredient knowledge base.
+- Helps users understand ingredient functions and potential compatibility concerns.
+- Supports ingredient-level analysis of existing skincare products.
+
+### **4. Ingredient Compatibility Engine**
+
+- Checks selected ingredient combinations for compatibility concerns.
+- Identifies combinations categorized as avoid, caution, or other supported compatibility levels.
+- Evaluates ingredient combinations within generated routines.
+- Helps users identify potential conflicts between existing products and recommended skincare ingredients.
+
+### **5. Product Recommendation & Budget Optimization**
+
+- Recommends products using a locally maintained product catalog.
+- Supports country-aware product selection and currency handling.
+- Provides product alternatives when available.
+- Estimates routine costs based on product pricing and assumed usage duration.
+- Attempts lower-cost substitutions when a specified monthly budget is exceeded.
+
+### **6. Application Guidance & Climate Context**
+
+- Provides skincare ingredient application instructions.
+- Includes product layering guidance.
+- Generates usage recommendations and active ingredient schedules.
+- Supports city-based climate context when available.
+
+### **7. Optional Deep Learning Acne Classification**
+
+- Supports an optional MobileNetV3-Small acne severity classification checkpoint.
+- Enables inference using a compatible trained PyTorch model.
+- Supports `.pt` and `.pth` model checkpoint formats.
+- Provides an optional deep learning classification baseline.
+
+\> Note: The trained model checkpoint is not bundled with the repository. The classifier is experimental and is not a clinically validated diagnostic tool.
+
+### **8. Privacy & Security**
+
+- Requires explicit consent for facial image analysis.
+- Processes uploaded images in memory without persisting original photos.
+- Stores progress history separately from facial images.
+- Includes basic per-IP API rate limiting.
+- Validates image formats, dimensions, and upload sizes.
+
+## **Tech Stack**
+
+| Component                 | Technology            |
+| ------------------------- | --------------------- |
+| Programming Language      | Python                |
+| Backend Framework         | Flask                 |
+| Computer Vision           | OpenCV                |
+| Facial Landmark Detection | MediaPipe FaceMesh    |
+| Image Processing          | Pillow, NumPy         |
+| Frontend                  | HTML, CSS, JavaScript |
+| Data Storage              | SQLite                |
+| Knowledge Base            | JSON                  |
+| Testing                   | Pytest                |
+| Optional Deep Learning    | PyTorch, Torchvision  |
+
+## **System Architecture**
+
+\`\`\`text\
+GlowGuide/\
+│\
+├── app.py\
+│\
+├── core/\
+│   ├── skin_analysis.py\
+│   ├── skin_profile.py\
+│   ├── ingredient_engine.py\
+│   ├── compatibility.py\
+│   ├── routine_generator.py\
+│   ├── product_engine.py\
+│   ├── application_guide.py\
+│   ├── climate.py\
+│   ├── knowledge.py\
+│   └── db.py\
+│\
+├── data/\
+│   ├── ingredients.json\
+│   └── products.json\
+│\
+├── models/\
+│   └── acne_classifier/\
+│\
+├── static/\
+│   ├── app.js\
+│   └── style.css\
+│\
+├── templates/\
+│   └── index.html\
+│\
+├── tests/\
+│   └── test_core.py\
+│\
+├── requirements.txt\
+├── pytest.ini\
+└── README.md\
+\`\`\`
+
+## **Installation & Setup**
+
+### **Prerequisites**
+
+- Python 3.11
+- pip package manager
+- Modern web browser
+
+### **1. Clone the Repository**
+
+\`\`\`bash\
+git clone https\://github.com/Moulya-Reddy/GlowGuide.git\
+cd GlowGuide\
+\`\`\`
+
+### **2. Create a Virtual Environment**
+
+**macOS / Linux**
+
+\`\`\`bash\
+python3.11 -m venv .venv\
+source .venv/bin/activate\
+\`\`\`
+
+**Windows PowerShell**
+
+\`\`\`powershell\
+py -3.11 -m venv .venv\
+.venv\Scripts\Activate.ps1\
+\`\`\`
+
+### **3. Install Dependencies**
+
+\`\`\`bash\
+python -m pip install --upgrade pip\
+pip install -r requirements.txt\
+\`\`\`
+
+### **4. Run the Application**
+
+\`\`\`bash\
+python app.py\
+\`\`\`
+
+Open the application in your browser:
+
+\`\`\`text\
+http\://127.0.0.1:5000\
+\`\`\`
+
+## **Running Tests**
+
 Run the test suite from the project root:
-python -m pytest
-The included tests cover areas such as:
+
+\`\`\`bash\
+python -m pytest\
+\`\`\`
+
+The test suite covers:
+
 - Ingredient compatibility rules
 - Budget-aware product selection
-- Skin profile precedence
-- Pregnancy-related retinol exclusion
-- Sensitive-skin active ingredient limits
+- Skin profile construction
+- Ingredient exclusion rules
+- Sensitive-skin ingredient limits
 - Ingredient label scanning
 - Routine application guidance
-- Questionnaire-only plan generation
-- Photo consent and invalid upload handling
+- Questionnaire-based plan generation
+- Photo consent and invalid image handling
 - No-face image handling
-- Main page rendering
-API Reference
-The Flask application exposes the following routes.
-Method	Endpoint	Description
-GET	/	Serves the main GlowGuide web interface
-POST	/api/analyze	Accepts questionnaire fields and an optional consented photo; returns analysis and routine plan
-POST	/api/label	Scans a submitted ingredient label
-POST	/api/save	Saves user-consented scores and progress
-GET	/api/history	Retrieves saved history for the browser device identifier
-DELETE	/api/history	Deletes saved history associated with that identifier
-POST /api/analyze
-Submit questionnaire values as form fields. The concerns field may be repeated for multiple concerns. To include a photo, send it as a multipart file field named photo and include consent=on.
+- Flask application rendering
 
-Example request using curl:
-curl -X POST http://127.0.0.1:5000/api/analyze \
-  -F "country=IN" \
-  -F "budget=budget" \
-  -F "skin_type=dry" \
-  -F "concerns=acne" \
-  -F "concerns=pigmentation"
-The response contains:
-- analysis: image analysis results, or null when no photo was supplied
-- plan: profile, ingredients, compatibility issues, weekly schedule, AM/PM routine, budget estimate, climate context, and notes
-POST /api/label
-JSON request:
-{
-  "text": "Aqua, Glycerin, Niacinamide"
-}
-Returns recognized ingredient IDs and label scan information.
-POST /api/save
-Saving requires explicit consent and an overall score payload. The application stores score/history data rather than the original photo.
-API Safety Limits
-- Maximum upload size: 12 MB
-- Minimum image dimension: 200 × 200 pixels
-- Allowed photo extensions: JPG, JPEG, PNG, WebP
-- Basic rate limit: 30 API requests per IP per minute
-Data & Model Notes
-- Ingredient knowledge and product catalog information are bundled in data/ingredients.json and data/products.json.
-- Product selection and price conversion are handled by the local product engine.
-- Price values and currency conversions should be treated as estimates unless independently verified.
-- MediaPipe FaceMesh is used for detailed facial landmarks where available.
-- The fallback face detector produces approximate regions and lower confidence.
-- The optional acne classifier requires a compatible trained checkpoint that is not included in this repository.
-Privacy
-GlowGuide is designed to process facial photos without retaining them:
-- Photo processing occurs in memory.
-- The application does not save uploaded photo files to disk.
-- Photo analysis requires the user to affirm consent.
-- Progress history is saved only after separate consent and contains scores/progress data, not photos.
-If deploying beyond localhost, review the database behavior, cookie configuration, logging, hosting environment, retention policy, and applicable privacy requirements before accepting real user data.
-Limitations & Responsible Use
-- Image scores are heuristic computer-vision measurements, not clinically validated skin assessments.
-- Lighting, camera quality, image angle, makeup, and image characteristics can affect results.
-- The fallback face-zone method is less precise than landmark-based analysis.
-- Photo analysis cannot reliably determine hydration, skin type, or the cause of redness.
-- Ingredient/product recommendations are informational and may not reflect every user's allergies, medical history, or sensitivities.
-- Product prices, availability, and climate context may be incomplete or outdated.
-- The optional acne classification model is not a diagnostic tool.
-- Users with persistent, painful, severe, or worsening skin concerns should consult a qualified healthcare professional.
-Future Improvements
-Potential directions for further development:
-- Improve validation and calibration of image-derived cosmetic observations.
-- Expand ingredient/product datasets and freshness checks.
-- Add stronger automated test coverage for image-analysis edge cases.
-- Improve explainability and confidence presentation for computer-vision outputs.
-- Add deployment configuration, monitoring, and security hardening.
-- Explore validated ML approaches while maintaining privacy and responsible-use safeguards.
-Related AI & Research Projects
-Explore other projects from the author's GitHub portfolio:
-- Facial Aging Using SAM
-- Multi-Agent Drone Coordination using Deep Reinforcement Learning
-- Agentic Task Assistant
-- RivalIQ — AI-Powered NBA Strategy Assistant
-- More repositories on GitHub
+## **API Reference**
+
+| Method | Endpoint       | Description                                           |
+| ------ | -------------- | ----------------------------------------------------- |
+| GET    | `/`            | Serves the main web interface                         |
+| POST   | `/api/analyze` | Analyzes questionnaire data and optional facial image |
+| POST   | `/api/label`   | Scans cosmetic ingredient labels                      |
+| POST   | `/api/save`    | Saves user-consented progress data                    |
+| GET    | `/api/history` | Retrieves saved progress history                      |
+| DELETE | `/api/history` | Deletes saved progress history                        |
+
+### **Analyze Skin & Generate Routine**
+
+**Endpoint:** `POST /api/analyze`
+
+Accepts questionnaire information and an optional consented facial image.
+
+Example request:
+
+\`\`\`bash\
+curl -X POST http\://127.0.0.1:5000/api/analyze \\\
+&#x20; -F "country=IN" \\\
+&#x20; -F "budget=budget" \\\
+&#x20; -F "skin_type=dry" \\\
+&#x20; -F "concerns=acne" \\\
+&#x20; -F "concerns=pigmentation"\
+\`\`\`
+
+The response includes:
+
+- Skin analysis results when an image is provided
+- Generated skin profile
+- Recommended ingredients
+- AM and PM routines
+- Ingredient compatibility warnings
+- Weekly treatment schedule
+- Budget estimate
+- Climate context
+- Application guidance
+
+### **Ingredient Label Scanning**
+
+**Endpoint:** `POST /api/label`
+
+Example JSON request:
+
+\`\`\`json\
+{\
+&#x20; "text": "Aqua, Glycerin, Niacinamide"\
+}\
+\`\`\`
+
+Returns recognized ingredient information and label scan results.
+
+## **Data & Model Information**
+
+- Ingredient knowledge is maintained in `data/ingredients.json`.
+- Product information is maintained in `data/products.json`.
+- Product selection and pricing are handled by the local recommendation engine.
+- Pricing and currency conversions are estimates and may not reflect current retail prices.
+- MediaPipe FaceMesh is used for facial landmark detection when available.
+- Haar-cascade fallback detection provides approximate facial regions.
+- Optional acne classification requires a compatible trained checkpoint not included in the repository.
+
+## **Privacy**
+
+GlowGuide is designed to process facial images without retaining them.
+
+- Facial images are processed in memory.
+- Original uploaded images are not stored by the application.
+- Image analysis requires explicit user consent.
+- Progress history is stored separately and does not include original facial photos.
+
+Before deploying beyond localhost, review database behavior, cookies, logging, hosting configuration, retention policies, and applicable privacy requirements.
+
+## **Limitations & Responsible Use**
+
+- Image-derived skin scores are heuristic and not clinically validated.
+- Lighting, camera quality, makeup, image angle, and resolution can influence results.
+- Facial region detection may be less accurate when using the fallback detector.
+- Image analysis cannot reliably determine hydration, skin type, or the medical cause of redness.
+- Recommendations may not account for every allergy, sensitivity, or medical condition.
+- Product pricing, availability, and climate information may be incomplete or outdated.
+- The optional acne classifier is experimental and is not a diagnostic tool.
+
+Users with persistent, painful, severe, or worsening skin concerns should consult a qualified healthcare professional.
+
+## **Future Improvements**
+
+- Improve validation and calibration of computer vision-based observations.
+- Expand ingredient and product knowledge bases.
+- Improve test coverage for image analysis edge cases.
+- Enhance explainability and confidence reporting.
+- Add deployment configuration and monitoring.
+- Explore more robust machine learning approaches while maintaining privacy safeguards.
+

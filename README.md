@@ -98,6 +98,7 @@ GlowGuide also provides ingredient label scanning, product suggestions, budget-a
 
 ## 📁 Project Structure
 
+'''
 GlowGuide/
 ├── app.py                      # Flask application and API endpoints
 ├── core/
@@ -126,6 +127,7 @@ GlowGuide/
 ├── requirements.txt             # Python dependencies
 ├── pytest.ini                   # Pytest configuration
 └── README.md                    # Project documentation
+'''
 
 ## **Installation & Setup**
 

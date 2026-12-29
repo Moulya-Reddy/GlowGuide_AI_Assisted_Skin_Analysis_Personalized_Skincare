@@ -1,0 +1,524 @@
+{
+ "niacinamide": {
+  "name": "Niacinamide",
+  "alias": [
+   "niacinamide",
+   "nicotinamide"
+  ],
+  "group": "barrier",
+  "benefit": "Supports the barrier and softens the look of uneven tone and pores.",
+  "concerns": {
+   "pores": 3,
+   "pigmentation": 2,
+   "oiliness": 2,
+   "redness": 1,
+   "acne": 1
+  },
+  "strength": "mild",
+  "typical_conc": "2-5% (up to 10%)",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "moderate",
+  "time": "any",
+  "caution": "Higher strengths can flush some skin.",
+  "references": []
+ },
+ "hyaluronic_acid": {
+  "name": "Hyaluronic Acid",
+  "alias": [
+   "hyaluronic",
+   "sodium hyaluronate"
+  ],
+  "group": "humectant",
+  "benefit": "Binds water at the skin surface.",
+  "concerns": {
+   "dryness": 3,
+   "fine_lines": 1
+  },
+  "strength": "mild",
+  "typical_conc": "0.1-2%",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "moderate",
+  "time": "any",
+  "caution": "Apply on damp skin and seal with moisturizer.",
+  "references": []
+ },
+ "glycerin": {
+  "name": "Glycerin",
+  "alias": [
+   "glycerin",
+   "glycerol"
+  ],
+  "group": "humectant",
+  "benefit": "Classic, well-studied humectant.",
+  "concerns": {
+   "dryness": 3
+  },
+  "strength": "mild",
+  "typical_conc": "3-10%",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "strong",
+  "time": "any",
+  "caution": "Generally well tolerated.",
+  "references": []
+ },
+ "squalane": {
+  "name": "Squalane",
+  "alias": [
+   "squalane"
+  ],
+  "group": "emollient",
+  "benefit": "Lightweight emollient that reduces water loss.",
+  "concerns": {
+   "dryness": 2,
+   "texture": 1
+  },
+  "strength": "mild",
+  "typical_conc": "n/a",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "limited",
+  "time": "any",
+  "caution": "Choose plant-derived if you prefer.",
+  "references": []
+ },
+ "urea": {
+  "name": "Urea",
+  "alias": [
+   "urea"
+  ],
+  "group": "humectant",
+  "benefit": "Hydrates and gently softens rough skin.",
+  "concerns": {
+   "dryness": 3,
+   "texture": 2
+  },
+  "strength": "mild",
+  "typical_conc": "5-10%",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "moderate",
+  "time": "any",
+  "caution": "May sting on broken skin.",
+  "references": []
+ },
+ "ceramides": {
+  "name": "Ceramides",
+  "alias": [
+   "ceramide"
+  ],
+  "group": "barrier",
+  "benefit": "Replenishes lipids that support the barrier.",
+  "concerns": {
+   "dryness": 3,
+   "redness": 2,
+   "texture": 1
+  },
+  "strength": "mild",
+  "typical_conc": "n/a",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "moderate",
+  "time": "any",
+  "caution": "Generally well tolerated.",
+  "references": []
+ },
+ "panthenol": {
+  "name": "Panthenol",
+  "alias": [
+   "panthenol",
+   "provitamin b5"
+  ],
+  "group": "soothing",
+  "benefit": "Conditions and soothes.",
+  "concerns": {
+   "redness": 2,
+   "dryness": 2
+  },
+  "strength": "mild",
+  "typical_conc": "1-5%",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "moderate",
+  "time": "any",
+  "caution": "Generally well tolerated.",
+  "references": []
+ },
+ "allantoin": {
+  "name": "Allantoin",
+  "alias": [
+   "allantoin"
+  ],
+  "group": "soothing",
+  "benefit": "Soothing skin conditioner.",
+  "concerns": {
+   "redness": 1,
+   "dryness": 1
+  },
+  "strength": "mild",
+  "typical_conc": "0.5-2%",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "limited",
+  "time": "any",
+  "caution": "Generally well tolerated.",
+  "references": []
+ },
+ "centella": {
+  "name": "Centella Asiatica",
+  "alias": [
+   "centella",
+   "madecassoside",
+   "asiaticoside"
+  ],
+  "group": "soothing",
+  "benefit": "Soothing botanical often used for reactive skin.",
+  "concerns": {
+   "redness": 2,
+   "acne": 1
+  },
+  "strength": "mild",
+  "typical_conc": "varies",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "limited",
+  "time": "any",
+  "caution": "Rare contact allergy; patch test.",
+  "references": []
+ },
+ "oatmeal": {
+  "name": "Colloidal Oatmeal",
+  "alias": [
+   "oat",
+   "avena"
+  ],
+  "group": "soothing",
+  "benefit": "Soothes dry, itchy-feeling skin.",
+  "concerns": {
+   "dryness": 2,
+   "redness": 2
+  },
+  "strength": "mild",
+  "typical_conc": "n/a",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "moderate",
+  "time": "any",
+  "caution": "Avoid if you have an oat allergy.",
+  "references": []
+ },
+ "salicylic_acid": {
+  "name": "Salicylic Acid (BHA)",
+  "alias": [
+   "salicylic"
+  ],
+  "group": "bha",
+  "benefit": "Oil-soluble exfoliant that helps clear pores.",
+  "concerns": {
+   "acne": 3,
+   "pores": 3,
+   "oiliness": 2,
+   "texture": 2
+  },
+  "strength": "active",
+  "typical_conc": "0.5-2%",
+  "frequency": "2-3 nights/week to start",
+  "irritation": "medium",
+  "pregnancy": "ask",
+  "evidence": "strong",
+  "time": "pm",
+  "caution": "Can dry or irritate. Use sunscreen daily.",
+  "references": []
+ },
+ "azelaic_acid": {
+  "name": "Azelaic Acid",
+  "alias": [
+   "azelaic"
+  ],
+  "group": "azelaic",
+  "benefit": "Helps blemishes, post-blemish marks and visible redness.",
+  "concerns": {
+   "acne": 3,
+   "pigmentation": 3,
+   "redness": 3
+  },
+  "strength": "active",
+  "typical_conc": "10-20%",
+  "frequency": "nightly or alternate nights",
+  "irritation": "low",
+  "pregnancy": "ask",
+  "evidence": "strong",
+  "time": "any",
+  "caution": "May tingle at first.",
+  "references": []
+ },
+ "benzoyl_peroxide": {
+  "name": "Benzoyl Peroxide",
+  "alias": [
+   "benzoyl peroxide"
+  ],
+  "group": "bp",
+  "benefit": "Antibacterial treatment for inflamed blemishes.",
+  "concerns": {
+   "acne": 3
+  },
+  "strength": "active",
+  "typical_conc": "2.5-5%",
+  "frequency": "2-3 times/week to start",
+  "irritation": "high",
+  "pregnancy": "ask",
+  "evidence": "strong",
+  "time": "any",
+  "caution": "Bleaches fabric. Can be drying.",
+  "references": []
+ },
+ "retinol": {
+  "name": "Retinol",
+  "alias": [
+   "retinol",
+   "retinyl"
+  ],
+  "group": "retinoid",
+  "benefit": "Supports smoother texture and the look of fine lines.",
+  "concerns": {
+   "fine_lines": 3,
+   "acne": 2,
+   "pigmentation": 2,
+   "texture": 2
+  },
+  "strength": "active",
+  "typical_conc": "0.1-1%",
+  "frequency": "start 2 nights/week, build slowly",
+  "irritation": "high",
+  "pregnancy": "avoid",
+  "evidence": "strong",
+  "time": "pm",
+  "caution": "Night only, with daily sunscreen. Avoid in pregnancy and breastfeeding.",
+  "references": []
+ },
+ "retinal": {
+  "name": "Retinal",
+  "alias": [
+   "retinal",
+   "retinaldehyde"
+  ],
+  "group": "retinoid",
+  "benefit": "Stronger-acting retinoid for the look of fine lines.",
+  "concerns": {
+   "fine_lines": 3,
+   "acne": 2,
+   "texture": 2
+  },
+  "strength": "active",
+  "typical_conc": "0.05-0.1%",
+  "frequency": "start 2 nights/week",
+  "irritation": "high",
+  "pregnancy": "avoid",
+  "evidence": "moderate",
+  "time": "pm",
+  "caution": "As for retinol; do not combine with other retinoids.",
+  "references": []
+ },
+ "vitamin_c": {
+  "name": "Vitamin C",
+  "alias": [
+   "ascorb"
+  ],
+  "group": "vitc",
+  "benefit": "Antioxidant that helps brighten the look of uneven tone.",
+  "concerns": {
+   "pigmentation": 3,
+   "dark_circles": 1,
+   "fine_lines": 1
+  },
+  "strength": "mild",
+  "typical_conc": "10-20% (L-ascorbic)",
+  "frequency": "morning",
+  "irritation": "medium",
+  "pregnancy": "ok",
+  "evidence": "strong",
+  "time": "am",
+  "caution": "Can sting on sensitive skin.",
+  "references": []
+ },
+ "tranexamic_acid": {
+  "name": "Tranexamic Acid",
+  "alias": [
+   "tranexamic"
+  ],
+  "group": "tone",
+  "benefit": "Helps the look of stubborn uneven tone.",
+  "concerns": {
+   "pigmentation": 3
+  },
+  "strength": "active",
+  "typical_conc": "2-5%",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ask",
+  "evidence": "moderate",
+  "time": "any",
+  "caution": "Ask a doctor if pregnant or on clotting medicines.",
+  "references": []
+ },
+ "alpha_arbutin": {
+  "name": "Alpha Arbutin",
+  "alias": [
+   "arbutin"
+  ],
+  "group": "tone",
+  "benefit": "Gentle tone-evening ingredient.",
+  "concerns": {
+   "pigmentation": 3
+  },
+  "strength": "mild",
+  "typical_conc": "2%",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "moderate",
+  "time": "any",
+  "caution": "Generally well tolerated.",
+  "references": []
+ },
+ "glycolic_acid": {
+  "name": "Glycolic Acid (AHA)",
+  "alias": [
+   "glycolic"
+  ],
+  "group": "aha",
+  "benefit": "Exfoliates the surface for smoother-looking skin.",
+  "concerns": {
+   "texture": 3,
+   "pigmentation": 2,
+   "fine_lines": 1
+  },
+  "strength": "active",
+  "typical_conc": "5-10%",
+  "frequency": "1-2 nights/week",
+  "irritation": "high",
+  "pregnancy": "ask",
+  "evidence": "strong",
+  "time": "pm",
+  "caution": "Raises sun sensitivity.",
+  "references": []
+ },
+ "lactic_acid": {
+  "name": "Lactic Acid (AHA)",
+  "alias": [
+   "lactic acid"
+  ],
+  "group": "aha",
+  "benefit": "Milder AHA that also hydrates.",
+  "concerns": {
+   "texture": 3,
+   "pigmentation": 2,
+   "dryness": 1
+  },
+  "strength": "active",
+  "typical_conc": "5-10%",
+  "frequency": "1-2 nights/week",
+  "irritation": "medium",
+  "pregnancy": "ask",
+  "evidence": "moderate",
+  "time": "pm",
+  "caution": "Raises sun sensitivity.",
+  "references": []
+ },
+ "mandelic_acid": {
+  "name": "Mandelic Acid (AHA)",
+  "alias": [
+   "mandelic"
+  ],
+  "group": "aha",
+  "benefit": "Larger, gentler AHA.",
+  "concerns": {
+   "texture": 2,
+   "acne": 1,
+   "pigmentation": 2
+  },
+  "strength": "active",
+  "typical_conc": "5-10%",
+  "frequency": "1-2 nights/week",
+  "irritation": "medium",
+  "pregnancy": "ask",
+  "evidence": "limited",
+  "time": "pm",
+  "caution": "Raises sun sensitivity.",
+  "references": []
+ },
+ "pha": {
+  "name": "PHA (Gluconolactone)",
+  "alias": [
+   "gluconolactone",
+   "lactobionic"
+  ],
+  "group": "pha",
+  "benefit": "Very gentle exfoliant.",
+  "concerns": {
+   "texture": 2,
+   "dryness": 1
+  },
+  "strength": "active",
+  "typical_conc": "4-10%",
+  "frequency": "2-3 nights/week",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "limited",
+  "time": "pm",
+  "caution": "Generally well tolerated.",
+  "references": []
+ },
+ "caffeine": {
+  "name": "Caffeine",
+  "alias": [
+   "caffeine"
+  ],
+  "group": "eye",
+  "benefit": "May temporarily reduce the look of under-eye puffiness.",
+  "concerns": {
+   "dark_circles": 2
+  },
+  "strength": "mild",
+  "typical_conc": "0.5-5%",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "limited",
+  "time": "am",
+  "caution": "Effects are temporary and cosmetic.",
+  "references": []
+ },
+ "peptides": {
+  "name": "Peptides",
+  "alias": [
+   "peptide"
+  ],
+  "group": "peptide",
+  "benefit": "Skin-conditioning ingredients used in anti-aging formulas.",
+  "concerns": {
+   "fine_lines": 2
+  },
+  "strength": "mild",
+  "typical_conc": "varies",
+  "frequency": "daily",
+  "irritation": "low",
+  "pregnancy": "ok",
+  "evidence": "limited",
+  "time": "any",
+  "caution": "Evidence varies by peptide.",
+  "references": []
+ }
+}

@@ -1,0 +1,714 @@
+[
+ {
+  "name": "Hydrating Facial Cleanser",
+  "brand": "CeraVe",
+  "category": "cleanser",
+  "ingredients": [
+   "ceramides",
+   "hyaluronic_acid"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://www.cerave.com",
+  "skin": [
+   "dry",
+   "normal"
+  ],
+  "product_id": "product_001",
+  "currency": "USD",
+  "price": 14,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Foaming Facial Cleanser",
+  "brand": "CeraVe",
+  "category": "cleanser",
+  "ingredients": [
+   "niacinamide",
+   "ceramides"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://www.cerave.com",
+  "skin": [
+   "oily",
+   "combination"
+  ],
+  "product_id": "product_002",
+  "currency": "USD",
+  "price": 14,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Gentle Skin Cleanser",
+  "brand": "Cetaphil",
+  "category": "cleanser",
+  "ingredients": [
+   "panthenol"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://www.cetaphil.com",
+  "skin": [
+   "dry",
+   "normal",
+   "combination"
+  ],
+  "product_id": "product_003",
+  "currency": "USD",
+  "price": 13,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Salicylic Acid Face Wash 2%",
+  "brand": "Minimalist",
+  "category": "cleanser",
+  "ingredients": [
+   "salicylic_acid"
+  ],
+  "tier": "budget",
+  "regions": [
+   "IN"
+  ],
+  "url": "https://beminimalist.co",
+  "skin": [
+   "oily",
+   "combination"
+  ],
+  "product_id": "product_004",
+  "currency": "USD",
+  "price": 6,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Niacinamide 10% + Zinc 1%",
+  "brand": "The Ordinary",
+  "category": "serum",
+  "ingredients": [
+   "niacinamide"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://theordinary.com",
+  "skin": [
+   "oily",
+   "combination",
+   "normal"
+  ],
+  "product_id": "product_005",
+  "currency": "USD",
+  "price": 7,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Hyaluronic Acid 2% + B5",
+  "brand": "The Ordinary",
+  "category": "serum",
+  "ingredients": [
+   "hyaluronic_acid",
+   "panthenol"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://theordinary.com",
+  "skin": [
+   "dry",
+   "normal"
+  ],
+  "product_id": "product_006",
+  "currency": "USD",
+  "price": 9,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Vitamin C Serum 10%",
+  "brand": "Minimalist",
+  "category": "serum",
+  "ingredients": [
+   "vitamin_c"
+  ],
+  "tier": "budget",
+  "regions": [
+   "IN"
+  ],
+  "url": "https://beminimalist.co",
+  "skin": [
+   "all"
+  ],
+  "product_id": "product_007",
+  "currency": "USD",
+  "price": 8,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Vitamin C Suspension 23%",
+  "brand": "The Ordinary",
+  "category": "serum",
+  "ingredients": [
+   "vitamin_c"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://theordinary.com",
+  "skin": [
+   "normal",
+   "oily"
+  ],
+  "product_id": "product_008",
+  "currency": "USD",
+  "price": 7,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Azelaic Acid Suspension 10%",
+  "brand": "The Ordinary",
+  "category": "treatment",
+  "ingredients": [
+   "azelaic_acid"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://theordinary.com",
+  "skin": [
+   "all"
+  ],
+  "product_id": "product_009",
+  "currency": "USD",
+  "price": 11,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "2% BHA Liquid Exfoliant",
+  "brand": "Paula's Choice",
+  "category": "treatment",
+  "ingredients": [
+   "salicylic_acid"
+  ],
+  "tier": "premium",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU"
+  ],
+  "url": "https://www.paulaschoice.com",
+  "skin": [
+   "oily",
+   "combination"
+  ],
+  "product_id": "product_010",
+  "currency": "USD",
+  "price": 35,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Salicylic Acid 2% Serum",
+  "brand": "Minimalist",
+  "category": "treatment",
+  "ingredients": [
+   "salicylic_acid"
+  ],
+  "tier": "budget",
+  "regions": [
+   "IN"
+  ],
+  "url": "https://beminimalist.co",
+  "skin": [
+   "oily",
+   "combination"
+  ],
+  "product_id": "product_011",
+  "currency": "USD",
+  "price": 6,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Retinol 0.3% Serum",
+  "brand": "Minimalist",
+  "category": "treatment",
+  "ingredients": [
+   "retinol"
+  ],
+  "tier": "budget",
+  "regions": [
+   "IN"
+  ],
+  "url": "https://beminimalist.co",
+  "skin": [
+   "all"
+  ],
+  "product_id": "product_012",
+  "currency": "USD",
+  "price": 7,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Retinol 0.5% in Squalane",
+  "brand": "The Ordinary",
+  "category": "treatment",
+  "ingredients": [
+   "retinol"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://theordinary.com",
+  "skin": [
+   "all"
+  ],
+  "product_id": "product_013",
+  "currency": "USD",
+  "price": 9,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Glycolic Acid 7% Toning Solution",
+  "brand": "The Ordinary",
+  "category": "treatment",
+  "ingredients": [
+   "glycolic_acid"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://theordinary.com",
+  "skin": [
+   "all"
+  ],
+  "product_id": "product_014",
+  "currency": "USD",
+  "price": 10,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Caffeine Solution 5% + EGCG",
+  "brand": "The Ordinary",
+  "category": "eye",
+  "ingredients": [
+   "caffeine"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://theordinary.com",
+  "skin": [
+   "all"
+  ],
+  "product_id": "product_015",
+  "currency": "USD",
+  "price": 9,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Moisturizing Cream",
+  "brand": "CeraVe",
+  "category": "moisturizer",
+  "ingredients": [
+   "ceramides",
+   "hyaluronic_acid"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://www.cerave.com",
+  "skin": [
+   "dry",
+   "normal"
+  ],
+  "product_id": "product_016",
+  "currency": "USD",
+  "price": 19,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "PM Facial Moisturizing Lotion",
+  "brand": "CeraVe",
+  "category": "moisturizer",
+  "ingredients": [
+   "ceramides",
+   "niacinamide"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://www.cerave.com",
+  "skin": [
+   "oily",
+   "combination",
+   "normal"
+  ],
+  "product_id": "product_017",
+  "currency": "USD",
+  "price": 17,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Toleriane Double Repair Moisturizer",
+  "brand": "La Roche-Posay",
+  "category": "moisturizer",
+  "ingredients": [
+   "ceramides",
+   "niacinamide"
+  ],
+  "tier": "mid",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://www.laroche-posay.com",
+  "skin": [
+   "dry",
+   "normal",
+   "combination"
+  ],
+  "product_id": "product_018",
+  "currency": "USD",
+  "price": 24,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Ultra Gentle Daily Defense SPF 50",
+  "brand": "Eucerin",
+  "category": "sunscreen",
+  "ingredients": [
+   "panthenol"
+  ],
+  "tier": "mid",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://www.eucerin.com",
+  "skin": [
+   "all"
+  ],
+  "product_id": "product_019",
+  "currency": "USD",
+  "price": 20,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Anthelios UVMune 400 SPF 50",
+  "brand": "La Roche-Posay",
+  "category": "sunscreen",
+  "ingredients": [
+   "panthenol"
+  ],
+  "tier": "premium",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://www.laroche-posay.com",
+  "skin": [
+   "all"
+  ],
+  "product_id": "product_020",
+  "currency": "USD",
+  "price": 36,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "name": "Hydro Boost Water Gel SPF 50",
+  "brand": "Neutrogena",
+  "category": "sunscreen",
+  "ingredients": [
+   "hyaluronic_acid"
+  ],
+  "tier": "budget",
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://www.neutrogena.com",
+  "skin": [
+   "oily",
+   "combination",
+   "normal"
+  ],
+  "product_id": "product_021",
+  "currency": "USD",
+  "price": 14,
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "product_id": "product_022",
+  "name": "Alpha Arbutin 2% + HA",
+  "brand": "The Ordinary",
+  "category": "serum",
+  "ingredients": [
+   "alpha_arbutin",
+   "hyaluronic_acid"
+  ],
+  "tier": "budget",
+  "currency": "USD",
+  "price": 9,
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://theordinary.com",
+  "skin": [
+   "all"
+  ],
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "product_id": "product_023",
+  "name": "Lactic Acid 5% + HA",
+  "brand": "The Ordinary",
+  "category": "treatment",
+  "ingredients": [
+   "lactic_acid",
+   "hyaluronic_acid"
+  ],
+  "tier": "budget",
+  "currency": "USD",
+  "price": 8,
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://theordinary.com",
+  "skin": [
+   "dry",
+   "normal",
+   "combination"
+  ],
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "product_id": "product_024",
+  "name": "Calm + Restore Oat Gel Moisturizer",
+  "brand": "Aveeno",
+  "category": "moisturizer",
+  "ingredients": [
+   "oatmeal",
+   "glycerin"
+  ],
+  "tier": "budget",
+  "currency": "USD",
+  "price": 16,
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "AU"
+  ],
+  "url": "https://www.aveeno.com",
+  "skin": [
+   "dry",
+   "normal",
+   "combination"
+  ],
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "product_id": "product_025",
+  "name": "Centella Unscented Serum",
+  "brand": "Purito",
+  "category": "serum",
+  "ingredients": [
+   "centella"
+  ],
+  "tier": "mid",
+  "currency": "USD",
+  "price": 18,
+  "regions": [
+   "US",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://purito.com",
+  "skin": [
+   "all"
+  ],
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ },
+ {
+  "product_id": "product_026",
+  "name": "Natural Moisturizing Factors + HA",
+  "brand": "The Ordinary",
+  "category": "moisturizer",
+  "ingredients": [
+   "glycerin",
+   "urea",
+   "hyaluronic_acid"
+  ],
+  "tier": "budget",
+  "currency": "USD",
+  "price": 13,
+  "regions": [
+   "US",
+   "CA",
+   "UK",
+   "EU",
+   "AU",
+   "IN"
+  ],
+  "url": "https://theordinary.com",
+  "skin": [
+   "dry",
+   "normal"
+  ],
+  "verified": false,
+  "last_verified": null,
+  "fragrance_free": null
+ }
+]

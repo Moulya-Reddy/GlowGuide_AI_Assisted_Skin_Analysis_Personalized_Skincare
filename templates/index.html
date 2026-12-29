@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GlowGuide</title><link rel="stylesheet" href="/static/style.css"></head><body>
+<header><h1>GlowGuide</h1><p>Understand your skin. Discover what works.</p></header>
+<main>
+<form id="f" class="card">
+ <h2>Your photo</h2>
+ <p class="hint">Front-facing, soft daylight, no filter. The photo is sent to the GlowGuide server you are running. When you run it on your own computer it stays on that computer, is processed in memory and is never saved. You can skip it and use the questionnaire only.</p>
+ <label for="photo">Photo (JPG, PNG or WebP)</label><input type="file" name="photo" id="photo" accept="image/jpeg,image/png,image/webp">
+ <img id="prev" alt="Preview of your photo" hidden>
+ <label class="check"><input type="checkbox" name="consent"> I consent to GlowGuide analysing my facial photo.</label>
+ <h2>About you</h2>
+ <div class="grid">
+  <label>Country<select name="country">{% for k,v in countries.items() %}<option value="{{k}}">{{v[0]}}</option>{% endfor %}</select></label>
+  <label>Budget per product<select name="budget"><option value="budget">Budget</option><option value="mid" selected>Mid</option><option value="premium">Premium</option></select></label>
+  <label>Monthly routine budget (optional, in your currency)<input type="number" name="monthly_budget" min="0" step="1"></label>
+  <label>Skin type<select name="skin_type"><option value="">Not sure</option><option>dry</option><option>oily</option><option>combination</option><option>normal</option></select></label>
+  <label>Skin feels tight after washing?<select name="tight"><option value="no">No</option><option value="yes">Yes</option></select></label>
+  <label>Shine by midday<select name="shine"><option value="none">None</option><option value="tzone">Forehead and nose</option><option value="all">Everywhere</option></select></label>
+  <label>Dry or flaky cheeks?<select name="cheek_dry"><option value="no">No</option><option value="yes">Yes</option></select></label>
+  <label>Does your skin change with seasons?<select name="seasonal"><option value="no">No</option><option value="yes">Yes</option></select></label>
+  <label>Sensitive or reactive?<select name="sensitive"><option value="no">No</option><option value="yes">Yes</option></select></label>
+  <label>Skincare experience<select name="experience"><option value="beginner">Beginner</option><option value="some" selected>Some</option><option value="advanced">Advanced</option></select></label>
+  <label>Pregnant or breastfeeding?<select name="pregnant"><option value="no">No</option><option value="yes">Yes</option></select></label>
+  <label>Painful, severe or persistent skin problems?<select name="severe"><option value="no">No</option><option value="yes">Yes</option></select></label>
+  <label>Your city (optional, for weather tips)<input type="text" name="city" autocomplete="address-level2"></label>
+  <label>Brands to avoid (comma separated)<input type="text" name="avoid_brands"></label>
+  <label>Preferred brands (comma separated)<input type="text" name="prefer_brands"></label>
+ </div>
+ <label class="check"><input type="checkbox" name="fragrance_free"> Prefer fragrance-free products</label>
+ <fieldset><legend>Main concerns</legend>
+  {% for c in ["acne","pores","pigmentation","fine_lines","dark_circles","redness","texture","dryness","oiliness"] %}
+  <label class="chip"><input type="checkbox" name="concerns" value="{{c}}"><span>{{c.replace('_',' ')}}</span></label>{% endfor %}
+ </fieldset>
+ <label for="cur">Products you already use: paste their ingredient lists (optional, to check for clashes)</label>
+ <textarea id="cur" name="current_labels" rows="3"></textarea>
+ <button id="go">Analyse my skin</button><p id="msg" role="status" aria-live="polite"></p>
+</form>
+<section id="out" hidden></section>
+<form id="lf" class="card"><h2>Check a product label</h2><p class="hint">Paste an ingredient list to see what is recognised and whether anything clashes.</p>
+ <label for="lt">Ingredient list</label><textarea id="lt" rows="3"></textarea><button type="submit">Explain this label</button><div id="lo"></div></form>
+</main><script src="/static/app.js"></script></body></html>

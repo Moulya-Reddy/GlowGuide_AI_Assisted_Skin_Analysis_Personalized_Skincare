@@ -115,8 +115,6 @@ GlowGuide/
 ├── data/
 │   ├── ingredients.json        # Ingredient dataset
 │   └── products.json           # Product catalog
-├── models/
-│   └── acne_classifier/        # Optional trained model checkpoint
 ├── static/
 │   ├── app.js                  # Frontend JavaScript
 │   └── style.css               # UI styling
